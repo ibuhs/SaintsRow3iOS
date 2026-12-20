@@ -12,12 +12,13 @@ ReXGlue translates the game's executable, with the title update from the Full Pa
 
 | Area | Observed behavior |
 | --- | --- |
-| macOS | Title, menus, a new game through the bank robbery, saving and loading after a relaunch. 22 missions opened by script, most of them at their start and at their later checkpoints, 45 seconds of play at each place; the city visited at 18 places by day and night. One crash, caused by a test command that filled the script memory; none in play. The renderer paused and resumed |
+| macOS | Title, menus, a new game through the bank robbery, saving and loading after a relaunch. 32 missions opened by script (the story from the second mission on except the third, the four strongholds and the six missions of the last two add-ons), most story missions at their later checkpoints too, 45 seconds of play at each place; the city visited at 18 places by day and night. One crash, caused by a test command that filled the script memory; none in play. The renderer paused and resumed |
 | iPhone Duo | Installed with its disc image, title update and add-ons; not opened |
 | Disc | The executable's hash verified |
 
 ### Known issues
 
+- The events of the first add-on, Genkibowl VII, have not been opened.
 - No mission after the first two has been played from start to finish. The script opens each part and plays at random.
 - Co-op needs Xbox LIVE or system link and has not been tried.
 
@@ -177,7 +178,7 @@ In Settings, **Background shader compilation** takes effect after fully closing 
 
 Play runs at the rate chosen in Settings: 30 frames per second, or up to 60.
 
-On an Apple Silicon Mac, muted and with the limit at 30, 447 of 658 windows of 300 frames ran at 29.8 FPS or more, and the mean was 29.7. They cover 40 minutes of opening missions and moving through the city by script, loading screens included, with three copies of this game and several other games running at the same time. The GPU was at most 44% busy. The process used 3.5 GB of memory at most, after more than an hour and over 40 changes of place.
+On an Apple Silicon Mac, muted and with the limit at 30, 989 of 1,445 windows of 300 frames ran at 29.8 FPS or more, and the mean was 29.5. They cover about four hours, added up over all copies, of opening missions and moving through the city by script, loading screens included, with two or three copies of this game and several other games running at the same time. The GPU was at most 44% busy. The process used 3.5 GB of memory at most, after more than an hour and over 40 changes of place.
 
 ## Technical notes
 
