@@ -1,0 +1,33 @@
+{
+  "title": "Saints Row: The Third - The Full Package",
+  "title_id": "5451086D",
+  "version": "0.0.0.3",
+  "discs": {
+    "1": {
+      "media_id": "4F438D81",
+      "executables": {
+        "default.xex": "a738e4d277a28feebbeabd56cdd339a10957ff7dede01318998869141d1b9bce"
+      }
+    },
+    "2": {
+      "title_id": "FFED2000",
+      "version": "0.0.0.13",
+      "media_id": "19761E03",
+      "executables": {
+        "default.xex": "db77a12aa686a22903110636cff976072f5b0426af859290ba55144b8fdfc074"
+      },
+      "required_files": {
+        "title_update.bin": 3727360,
+        "content/0000000000000000/FFED2000/FFFFFFFF/15E7D80C51B8AEFA298F7446F9A617C3B5D735D954": 274018304,
+        "content/0000000000000000/FFED2000/FFFFFFFF/56A41823AAAFAD98E2647400E37B17CEF662677554": 129474560,
+        "content/0000000000000000/FFED2000/FFFFFFFF/89BF5F2631E4146B4E6E05A4D49948E308E1898054": 270336,
+        "content/0000000000000000/FFED2000/FFFFFFFF/A78A13B309964BE4C87173F4E25C809F45E5DC6E54": 127836160
+      }
+    }
+  },
+  "title_update": {
+    "version": "0.0.4.3",
+    "package": "426ca6d4a0c14bae094be2644802a72c72eb1600b3cce0454f6517167e89bb3a",
+    "default.xexp": "0a51e619766ad597ef4560a894d077bf118ef04306b531055412ef00c7cb4e0b"
+  }
+}

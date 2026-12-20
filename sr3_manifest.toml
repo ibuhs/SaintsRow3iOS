@@ -1,0 +1,22 @@
+template_dir = "templates"
+
+[project]
+name = "sr3"
+sdk_version = "0.13.1"
+game_root = "input"
+
+[entrypoint]
+# input/default.xexp (title update 3) lies next to it, so this is the updated executable, 0.0.4.3.
+file_path = "input/default.xex"
+out_directory_path = "generated/default"
+# C runtime setjmp/longjmp, found by their register save and restore (std r13,152(r3) / ld r13,152(r7)).
+setjmp_address = 0x82DE2FB0
+longjmp_address = 0x82B37990
+
+# XAudio2's mixer waits here for its helper threads by spinning (db16cyc, which translates to nothing).
+[[entrypoint.midasm_hook]]
+address = 0x82BF62CC
+name = "Sr3MixerWait"
+
+[vector_math]
+vexptefp = "exact"
