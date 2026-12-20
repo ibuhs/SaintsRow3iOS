@@ -13,7 +13,7 @@ ReXGlue translates the game's executable, with the title update from the Full Pa
 | Area | Observed behavior |
 | --- | --- |
 | macOS | Title, menus, a new game through the bank robbery, saving and loading after a relaunch. 32 missions opened by script (the story from the second mission on except the third, the four strongholds and the six missions of the last two add-ons), most story missions at their later checkpoints too, 45 seconds of play at each place; the city visited at 18 places by day and night. One crash, caused by a test command that filled the script memory; none in play. The renderer paused and resumed |
-| iPhone Duo | Installed with its disc image, title update and add-ons; not opened |
+| iPhone Duo | One session of 2.5 minutes, the first launch: shaders prepared, title update and all four add-ons loaded, then about a minute in the game. No crash |
 | Disc | The executable's hash verified |
 
 ### Known issues
@@ -177,6 +177,16 @@ In Settings, **Background shader compilation** takes effect after fully closing 
 ## Performance
 
 Play runs at the rate chosen in Settings: 30 frames per second, or up to 60.
+
+On an iPhone Duo, first launch, 2.5 minutes, limit at 30, heat level 2 throughout:
+
+| | Measured |
+| --- | --- |
+| Building the 3,953 recorded pipelines, clean install | 49.5 s |
+| Before the game loaded | 29.2 and 30.0 FPS in two windows of 300 frames |
+| While the game loaded and the first scene appeared | 27.0 and 27.2 FPS, longest frame 497 ms, with 39 shader compiles |
+| The 40 seconds after that | 29.7, 30.0, 30.0 and 30.1 FPS, longest frame 81 ms, GPU 42–89% busy |
+| Memory | 1.7 GB at most, with 1.7 GB left |
 
 On an Apple Silicon Mac, muted and with the limit at 30, 989 of 1,445 windows of 300 frames ran at 29.8 FPS or more, and the mean was 29.5. They cover about four hours, added up over all copies, of opening missions and moving through the city by script, loading screens included, with two or three copies of this game and several other games running at the same time. The GPU was at most 44% busy. The process used 3.5 GB of memory at most, after more than an hour and over 40 changes of place.
 
